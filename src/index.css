@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #16132b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #a855f7, #6366f1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #c084fc, #818cf8);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0f0d1f;
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.type-normal { background: linear-gradient(135deg, #a8a878, #8a8a5e); }
+.type-fire { background: linear-gradient(135deg, #f08030, #dd6610); }
+.type-water { background: linear-gradient(135deg, #6890f0, #4a72d0); }
+.type-electric { background: linear-gradient(135deg, #f8d030, #e0b820); }
+.type-grass { background: linear-gradient(135deg, #78c850, #5ea038); }
+.type-ice { background: linear-gradient(135deg, #98d8d8, #70c0c0); }
+.type-fighting { background: linear-gradient(135deg, #c03028, #a01810); }
+.type-poison { background: linear-gradient(135deg, #a040a0, #803080); }
+.type-ground { background: linear-gradient(135deg, #e0c068, #c0a048); }
+.type-flying { background: linear-gradient(135deg, #a890f0, #8870d0); }
+.type-psychic { background: linear-gradient(135deg, #f85888, #e04068); }
+.type-bug { background: linear-gradient(135deg, #a8b820, #8a9a10); }
+.type-rock { background: linear-gradient(135deg, #b8a038, #9a8220); }
+.type-ghost { background: linear-gradient(135deg, #705898, #584080); }
+.type-dragon { background: linear-gradient(135deg, #7038f8, #5020d8); }
+.type-dark { background: linear-gradient(135deg, #705848, #584030); }
+.type-steel { background: linear-gradient(135deg, #b8b8d0, #9a9ab0); }
+.type-fairy { background: linear-gradient(135deg, #ee99ac, #d07090); }
+
+.card-bg-fire { background: linear-gradient(135deg, rgba(240, 128, 48, 0.15), rgba(240, 128, 48, 0.05)); }
+.card-bg-water { background: linear-gradient(135deg, rgba(104, 144, 240, 0.15), rgba(104, 144, 240, 0.05)); }
+.card-bg-grass { background: linear-gradient(135deg, rgba(120, 200, 80, 0.15), rgba(120, 200, 80, 0.05)); }
+.card-bg-electric { background: linear-gradient(135deg, rgba(248, 208, 48, 0.15), rgba(248, 208, 48, 0.05)); }
+.card-bg-psychic { background: linear-gradient(135deg, rgba(248, 88, 136, 0.15), rgba(248, 88, 136, 0.05)); }
+.card-bg-ice { background: linear-gradient(135deg, rgba(152, 216, 216, 0.15), rgba(152, 216, 216, 0.05)); }
+.card-bg-dragon { background: linear-gradient(135deg, rgba(112, 56, 248, 0.15), rgba(112, 56, 248, 0.05)); }
+.card-bg-dark { background: linear-gradient(135deg, rgba(112, 88, 72, 0.15), rgba(112, 88, 72, 0.05)); }
+.card-bg-fairy { background: linear-gradient(135deg, rgba(238, 153, 172, 0.15), rgba(238, 153, 172, 0.05)); }
+.card-bg-fighting { background: linear-gradient(135deg, rgba(192, 48, 40, 0.15), rgba(192, 48, 40, 0.05)); }
+.card-bg-poison { background: linear-gradient(135deg, rgba(160, 64, 160, 0.15), rgba(160, 64, 160, 0.05)); }
+.card-bg-ground { background: linear-gradient(135deg, rgba(224, 192, 104, 0.15), rgba(224, 192, 104, 0.05)); }
+.card-bg-flying { background: linear-gradient(135deg, rgba(168, 144, 240, 0.15), rgba(168, 144, 240, 0.05)); }
+.card-bg-bug { background: linear-gradient(135deg, rgba(168, 184, 32, 0.15), rgba(168, 184, 32, 0.05)); }
+.card-bg-rock { background: linear-gradient(135deg, rgba(184, 160, 56, 0.15), rgba(184, 160, 56, 0.05)); }
+.card-bg-ghost { background: linear-gradient(135deg, rgba(112, 88, 152, 0.15), rgba(112, 88, 152, 0.05)); }
+.card-bg-steel { background: linear-gradient(135deg, rgba(184, 184, 208, 0.15), rgba(184, 184, 208, 0.05)); }
+.card-bg-normal { background: linear-gradient(135deg, rgba(168, 168, 120, 0.15), rgba(168, 168, 120, 0.05)); }
+
+@keyframes fillBar {
+  from { width: 0; }
+}
+
+.stat-bar-fill {
+  animation: fillBar 1s ease-out;
+}
